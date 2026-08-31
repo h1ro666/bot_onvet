@@ -1,0 +1,56 @@
+{
+  "users": {
+    "8345402988": {
+      "id": 8345402988,
+      "name": "iodine",
+      "username": "lonode",
+      "created_at": "2026-08-31T10:44:09.367474",
+      "total_answers": 1,
+      "likes_received": 0,
+      "dislikes_received": 1,
+      "is_banned": false
+    },
+    "7501355771": {
+      "id": 7501355771,
+      "name": "Web jab",
+      "username": "wuzetu",
+      "created_at": "2026-08-31T10:53:49.464081",
+      "total_answers": 1,
+      "likes_received": 0,
+      "dislikes_received": 0,
+      "is_banned": false
+    },
+    "6973305084": {
+      "id": 6973305084,
+      "name": "h1ro",
+      "username": "soexc",
+      "created_at": "2026-08-31T10:54:07.572142",
+      "total_answers": 0,
+      "likes_received": 0,
+      "dislikes_received": 0,
+      "is_banned": false
+    }
+  },
+  "answers": [],
+  "subjects": [
+    "Математика",
+    "Алгебра",
+    "Геометрия",
+    "Русский язык",
+    "Литература",
+    "Физика",
+    "Химия",
+    "Биология",
+    "История",
+    "Обществознание",
+    "География",
+    "Английский язык",
+    "Информатика",
+    "ОБЖ",
+    "Немецкий язык"
+  ],
+  "banned_users": [],
+  "stats": {
+    "total_published_all_time": 2
+  }
+}
